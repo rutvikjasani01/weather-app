@@ -6,7 +6,7 @@ import os
 st.set_page_config(page_title='weather App',page_icon='⛅')
 
 load_dotenv()
-API_KEY = os.get('WEATHER_API_KEY') 
+API_KEY = os.getenv('WEATHER_API_KEY') 
 
 st.title('Weather App ⛅')
 
